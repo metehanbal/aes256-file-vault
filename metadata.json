@@ -1,0 +1,6 @@
+{
+  "name": "Kriptokasa — AES-256-GCM Dosya Şifreleme Kasası",
+  "description": "Web Crypto API tabanlı, sıfır bilgi (Zero-Knowledge) mimarisiyle çalışan istemci taraflı AES-256-GCM dosya şifreleme ve şifre çözme kasası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
